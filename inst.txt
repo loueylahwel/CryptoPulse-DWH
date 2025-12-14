@@ -1,0 +1,5 @@
+-----------------SUPERSET_DOCKER---------------------
+    START
+docker compose -f docker-compose-non-dev.yml up -d
+    SHUTDONW
+docker compose -f docker-compose-non-dev.yml down
