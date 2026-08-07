@@ -1,5 +1,7 @@
 # CryptoPulse-DWH: Real-Time Volatility Analytics
 
+![demo](docs/demo.gif)
+
 A serverless Data Warehouse solution designed to ingest high-frequency cryptocurrency exchange rates and calculate statistical volatility metrics (OHLC, Standard Deviation) in real-time.
 
 
